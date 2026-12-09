@@ -8,7 +8,7 @@ license = "GPL-3.0-or-later"
 [dependencies]
 gtk = { package = "gtk4", version = "0.11", features = ["v4_12"] }
 adw = { package = "libadwaita", version = "0.9", features = ["v1_6"] }
-aws-config = "1"
+aws-config = { version = "1", features = ["credentials-login"] }
 aws-sdk-s3 = "1"
 tokio = { version = "1", features = ["rt-multi-thread", "fs", "io-util", "macros"] }
 serde = { version = "1", features = ["derive"] }
