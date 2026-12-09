@@ -49,6 +49,26 @@ cargo run --release
 
 Connections are saved in `~/.config/cubeta/connections.json` (mode 0600).
 
+### macOS
+
+Install the libraries with [Homebrew](https://brew.sh):
+
+```sh
+brew install gtk4 libadwaita pkgconf
+```
+
+Then build the app and copy it to Applications:
+
+```sh
+./scripts/bundle-macos.sh
+rm -rf /Applications/Cubeta.app
+cp -R target/Cubeta.app /Applications/
+```
+
+The app uses Homebrew's libraries, so it does not run on a Mac without them.
+Opened from Finder, it does not see variables set in your shell, such as
+`AWS_PROFILE` or `PATH`.
+
 ## Shortcuts
 
 | Keys | Action |
